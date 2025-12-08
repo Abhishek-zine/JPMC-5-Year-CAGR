@@ -1,1 +1,54 @@
-# JPMC-5-Year-CAGR
+# 💰 JP Morgan Chase - 5 Year CAGR Analysis
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Financial Analysis](https://img.shields.io/badge/Financial_Analysis-0078D4?style=for-the-badge)
+![JPMC](https://img.shields.io/badge/JP_Morgan_Chase-003366?style=for-the-badge)
+
+Financial analysis project calculating and visualizing 5-year Compound Annual Growth Rate (CAGR) for JP Morgan Chase, demonstrating financial modeling, growth analysis, and data visualization skills in corporate finance.
+
+## 🎯 Project Overview
+
+Comprehensive analysis of JP Morgan Chase's financial performance over a 5-year period, calculating CAGR metrics across key financial indicators and providing insights into the company's growth trajectory.
+
+## ✨ Key Features
+
+- CAGR calculation for key financial metrics
+- Revenue and profit trend analysis
+- Data visualization and charting
+- Growth rate comparisons
+- Financial modeling
+
+## 🛠️ Technical Stack
+
+- Microsoft Excel - Financial modeling
+- Advanced formulas and functions
+- Data visualization tools
+
+## 📊 CAGR Formula
+
+```
+CAGR = (Ending Value / Beginning Value)^(1/Number of Years) - 1
+```
+
+## 📈 Key Insights
+
+- JPMC's growth rate over 5 years
+- Performance consistency analysis
+- Growth drivers identification
+- Market position assessment
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/Abhishek-zine/JPMC-5-Year-CAGR.git
+```
+
+## 📧 Contact
+
+**Abhishek Zine**
+- Email: abhishekzine201@gmail.com
+- GitHub: [@Abhishek-zine](https://github.com/Abhishek-zine)
+
+---
+
+**Financial Analysis Project** | **Last Updated: December 2025**
