@@ -7,6 +7,8 @@
 
 Financial analysis project calculating and visualizing 5-year Compound Annual Growth Rate (CAGR) for JP Morgan Chase, demonstrating financial modeling, growth analysis, and data visualization skills.
 
+> **Context:** Portfolio and learning exercise. It was not commissioned by, or delivered to, JPMorgan Chase.
+
 ## 🎯 Project Overview
 
 Comprehensive analysis of JP Morgan Chase's financial performance over a 5-year period, calculating CAGR metrics across key financial indicators and providing insights into the company's growth trajectory.
